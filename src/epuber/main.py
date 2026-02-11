@@ -4,9 +4,9 @@ import sys
 from pathlib import Path
 import time
 from tqdm import tqdm
-from src.epuber.pipeline import MarkerEngine
-from src.epuber.builder import EpubBuilder
-from src.epuber.stats import StatsSaver
+from .pipeline import MarkerEngine
+from .builder import EpubBuilder
+from .stats import StatsSaver
 
 def main():
     
