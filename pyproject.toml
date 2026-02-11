@@ -1,0 +1,21 @@
+[project]
+name = "epuber"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "lxml>=6.0.2",
+    "marker-pdf>=1.10.2",
+]
+
+[project.scripts]
+epuber = "epuber.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/epuber"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
